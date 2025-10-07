@@ -1,0 +1,18 @@
+# macOS
+.DS_Store
+
+# Python bytecode/cache
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# Editor
+.vscode/
+
+# Project data/artifacts
+/2024 Projects/
+/2024 Projects copy/
+train_data.csv
+/lora_sports_promo/
